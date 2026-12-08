@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+models/saved_model/*.joblib
+models/saved_model/metrics.json
+data/SMSSpamCollection
+data/sms_spam_collection.zip
